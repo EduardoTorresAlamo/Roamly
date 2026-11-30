@@ -28,8 +28,6 @@ dist-ssr
 *.sln
 *.sw?
 
-.claude-flow/
-CLAUDE.md
 pending-insights.jsonl
 node_modules
 dist
@@ -40,16 +38,9 @@ dist-ssr
 .idea
 .DS_Store
 *.suo
-.claude/
 landing
 
-# Local working files (not part of the project)
-CLAUDE.md
-AGENTS.md
-WARP.md
+# Local working notes (not part of the project)
 REVIEW_FINDINGS.md
 landing-plan.md
-.claude/
-.claude-flow/
-.codegraph/
 .audit/
